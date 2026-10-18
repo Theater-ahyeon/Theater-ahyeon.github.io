@@ -5,5 +5,5 @@ export function showcaseArt(project){
 }
 export function showcaseSources(project){
  const s=project.showcase;if(!s)return '';
- return `<section class="project-showcase-sources" aria-label="原仓库项目展示"><h3>原仓库展示</h3><p>${escapeText(s.notice)}。${s.links.length?'以下链接打开仓库中的原始文件。':'当前以仓库文档摘要呈现，不使用虚构应用界面。'}</p>${s.links.length?`<div>${s.links.map(link=>`<a href="${escapeText(link.url)}" target="_blank" rel="noreferrer"><span>${escapeText(link.label)}</span><small>${escapeText(link.kind)}</small><b aria-hidden="true">↗</b></a>`).join('')}</div>`:''}<a class="showcase-readme" href="${escapeText(s.source)}" target="_blank" rel="noreferrer">阅读此版本 README <span>${escapeText(s.commit.slice(0,7))} ↗</span></a></section>`;
+ return `<section class="project-showcase-sources" aria-label="原仓库项目展示"><h3>原仓库展示</h3><p>${escapeText(s.notice)}。${s.links.length?'以下链接打开仓库中的原始文件。':'暂无公开应用截图，可阅读此版本 README。'}</p>${s.links.length?`<div>${s.links.map(link=>`<a href="${escapeText(link.url)}" target="_blank" rel="noreferrer"><span>${escapeText(link.label)}</span><small>${escapeText(link.kind)}</small><b aria-hidden="true">↗</b></a>`).join('')}</div>`:''}<a class="showcase-readme" href="${escapeText(s.source)}" target="_blank" rel="noreferrer">阅读此版本 README <span>${escapeText(s.commit.slice(0,7))} ↗</span></a></section>`;
 }

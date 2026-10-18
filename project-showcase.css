@@ -21,3 +21,5 @@
 .detail-art.has-repository-exhibit .repository-exhibit{position:relative;inset:auto;min-height:480px;height:100%}
 @media(max-width:980px){.detail-art.has-repository-exhibit{min-height:360px}.detail-art.has-repository-exhibit .repository-exhibit{min-height:360px;height:auto;padding:40px 30px 70px}}
 @media(max-width:680px){.detail-art.has-repository-exhibit .repository-exhibit{padding:23px 22px 65px}}
+
+.static-fallback .project-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:18px}

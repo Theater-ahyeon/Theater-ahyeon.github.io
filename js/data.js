@@ -23,6 +23,8 @@ export const chapters = {
 export const projects = [
   {
     "id": "midnight-contract",
+    "image": "./assets/projects/midnight-contract.webp",
+    "imageAlt": "midnight-contract · AI 生成项目概念图，非应用截图",
     "no": "01",
     "title": "MIDNIGHT",
     "subtitle": "零点契约",
@@ -99,6 +101,8 @@ export const projects = [
   },
   {
     "id": "subtext",
+    "image": "./assets/projects/subtext.webp",
+    "imageAlt": "subtext · AI 生成项目概念图，非应用截图",
     "no": "02",
     "title": "SUBTEXT",
     "subtitle": "知微 · Subtext",
@@ -158,6 +162,8 @@ export const projects = [
   },
   {
     "id": "airp",
+    "image": "./assets/projects/airp.webp",
+    "imageAlt": "airp · AI 生成项目概念图，非应用截图",
     "no": "03",
     "title": "AIRP",
     "subtitle": "本地叙事与长期记忆",
@@ -217,6 +223,8 @@ export const projects = [
   },
   {
     "id": "skin-craft",
+    "image": "./assets/projects/skin-craft.webp",
+    "imageAlt": "skin-craft · AI 生成项目概念图，非应用截图",
     "no": "04",
     "title": "SKIN CRAFT",
     "subtitle": "Agent 前端定制技能",
@@ -275,6 +283,8 @@ export const projects = [
   },
   {
     "id": "darkside-simulation",
+    "image": "./assets/projects/darkside-simulation.webp",
+    "imageAlt": "darkside-simulation · AI 生成项目概念图，非应用截图",
     "no": "05",
     "title": "DARKSIDE",
     "subtitle": "黑暗森林 · 文明模拟",
@@ -334,6 +344,8 @@ export const projects = [
   },
   {
     "id": "PersonalizationTripSystem",
+    "image": "./assets/projects/trip-system.webp",
+    "imageAlt": "PersonalizationTripSystem · AI 生成项目概念图，非应用截图",
     "no": "06",
     "title": "TRIP SYSTEM",
     "subtitle": "个性化旅游系统",

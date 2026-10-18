@@ -34,6 +34,7 @@ function imageURL(value) {
 }
 
 function shapeFor(project) {
+  if (imageURL(project.image)) return 'showreel';
   if(project.showcase)return 'repository';
   if ((project.artKind || project.id) === 'dialogue') return 'dialogue';
   if ((project.artKind || project.id) === 'archive') return 'archive';
