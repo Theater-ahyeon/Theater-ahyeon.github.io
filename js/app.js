@@ -4,8 +4,8 @@ import {observationTransfer,dockObservationTransfer,refreshObservationTransfer,c
 import {mountNavigationCinema} from './navigation-cinema.js?v=21.12-public9';
 import {openingLayers} from './opening-layers.js?v=21.12-public9';
 import {monitorImage} from './media.js?v=21.12-public9';
-import {profile, chapters, projects, studies} from './data.js?v=21.12-public9';
-import {home,works,studiesView,about,projectDetail,studyPanel,studySource} from './components.js?v=21.12-public9';
+import {profile, chapters, projects, studies} from './data.js?v=21.12-public10';
+import {home,works,studiesView,about,projectDetail,studyPanel,studySource} from './components.js?v=21.12-public10';
 import {AmbientField} from './motion.js?v=21.12-public9';
 import {Choreography} from './choreography.js?v=21.12-public9';
 const main=document.querySelector('#main'),intro=document.querySelector('#intro'),dialog=document.querySelector('#detail-dialog'),shell=document.querySelector('.app-shell');

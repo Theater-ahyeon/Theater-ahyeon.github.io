@@ -1,15 +1,16 @@
 export const profile = {
  "name": "theater",
- "tagline": "视觉与交互实验",
+ "tagline": "AI 全栈工程师",
  "siteType": "个人博客与作品集",
  "github": "https://github.com/Theater-ahyeon",
- "metaSummary": "个人博客首页，记录 AI 应用、开发工具、交互模拟与视觉实验。",
+ "metaSummary": "现于 360 集团实习，担任 AI 全栈工程师，主要技术栈为 AI Agent。",
  "intro": [
-  "用代码连接构想，用交互展开体验。",
-  "这里记录我的公开作品与视觉探索。"
+  "现于 360 集团实习，担任 AI 全栈工程师。",
+  "主要技术栈为 AI Agent，记录工程实践与公开作品。"
  ],
  "summary": [
-  "从 AI 工作台、记忆应用到交互模拟，",
+  "现于 360 集团实习，担任 AI 全栈工程师。",
+  "主要技术栈为 AI Agent。",
   "这里收录我的公开 GitHub 项目，以及参与上游项目的贡献。"
  ]
 };
